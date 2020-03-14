@@ -1,1 +1,1 @@
-Welcome to the e-voting wiki!
+[Functional requirements ](https://github.com/aminoiu/e-voting.wiki.git)
