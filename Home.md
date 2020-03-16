@@ -6,4 +6,4 @@
 
 ### Pages
 
-[Functional requirements](https://github.com/aminoiu/e-voting.wiki.git)
+[Functional requirements](https://github.com/aminoiu/e-voting/wiki/Functional-requirements)
