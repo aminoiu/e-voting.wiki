@@ -7,4 +7,5 @@
 ### Pages
 
 [Functional requirements](https://github.com/aminoiu/e-voting/wiki/Functional-requirements)
+
 [Non_Functional requirements](https://github.com/aminoiu/e-voting/wiki/Non-Functional-requirements)
