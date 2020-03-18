@@ -6,12 +6,10 @@
 
 ### Pages
 
-[Functional requirements](https://github.com/aminoiu/e-voting/wiki/Functional-requirements)
+* [Functional requirements](https://github.com/aminoiu/e-voting/wiki/Functional-requirements)
+* [Non_Functional requirements](https://github.com/aminoiu/e-voting/wiki/Non-Functional-requirements)
 
-[Non_Functional requirements](https://github.com/aminoiu/e-voting/wiki/Non-Functional-requirements)
+_**Viewpoint catalog**_
 
-Viewpoint catalog
-
- >  [Functional viewpoint](https://github.com/aminoiu/e-voting/wiki/Functional-viewpoint)
-> 
- >  [Informational viewpoint](https://github.com/aminoiu/e-voting/wiki/Informational-viewpoints)
+ * [Functional viewpoint](https://github.com/aminoiu/e-voting/wiki/Functional-viewpoint)
+ * [Informational viewpoint](https://github.com/aminoiu/e-voting/wiki/Informational-viewpoints)
