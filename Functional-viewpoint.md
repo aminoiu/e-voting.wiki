@@ -5,5 +5,4 @@ Post-Voting - Administrators are generating reports with voting results.
 
 Below are presented some activity diagrams which describes these parts, from administrator and voter perspective.
 
-
-![Functional viewpoint](images/Functional_viewpoint.jpg)
+<div align="center"> [[images/Functional_viewpoint.jpg]]</div>
