@@ -6,4 +6,4 @@ Post-Voting - Administrators are generating reports with voting results.
 Below are presented some activity diagrams which describes these parts, from administrator and voter perspective.
 
 
-![Functional Viewpoint](github.com/aminoiu/e-voting.wiki.git/Functionalviewpoint.jpg)
+<div align="center"> [[images/Functional_viewpoint.jpg]]</div>
