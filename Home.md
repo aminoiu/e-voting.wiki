@@ -9,3 +9,7 @@
 [Functional requirements](https://github.com/aminoiu/e-voting/wiki/Functional-requirements)
 
 [Non_Functional requirements](https://github.com/aminoiu/e-voting/wiki/Non-Functional-requirements)
+
+**Viewpoint catalog**
+   >  1. [Functional viewpoint](https://github.com/aminoiu/e-voting/wiki/Functional-viewpoint)
+   >  2. [Informational viewpoint](https://github.com/aminoiu/e-voting/wiki/Informational-viewpoints)
