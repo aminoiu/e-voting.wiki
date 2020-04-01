@@ -1,1 +1,1 @@
-System components
+<img src="images/Deployment_viewpoint.png">
