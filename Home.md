@@ -13,3 +13,5 @@ _**Viewpoint catalog**_
 
  * [Functional viewpoint](https://github.com/aminoiu/e-voting/wiki/Functional-viewpoint)
  * [Informational viewpoint](https://github.com/aminoiu/e-voting/wiki/Informational-viewpoints)
+ * [Deployment viewpoint](https://github.com/aminoiu/e-voting/wiki/Deployment-viewpoint)
+
