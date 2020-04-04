@@ -10,4 +10,4 @@
 | [8#](https://github.com/aminoiu/e-voting/issues/23)  | Process of the voting session and its results should be visible on mobile application.  |
 | [9#](https://github.com/aminoiu/e-voting/issues/16)  | None of the users are allowed to edit the vote.  |
 | [10#](https://github.com/aminoiu/e-voting/issues/3)  | Voter authenticates into the system using e-mail and password. |
-| [11#](https://github.com/aminoiu/e-voting/issues/25) | Voter should have the possibility to visualize his options in passed voting session, by specific authentication type. |
+| [11#](https://github.com/aminoiu/e-voting/issues/25) | Voter should have the possibility to visualize his options in passed voting session. |
