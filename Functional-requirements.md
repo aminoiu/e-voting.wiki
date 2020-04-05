@@ -11,4 +11,4 @@
 | [9#](https://github.com/aminoiu/e-voting/issues/16)  | None of the users are allowed to edit the vote.  |
 | [10#](https://github.com/aminoiu/e-voting/issues/3)  | Voter authenticates into the system using e-mail and password. |
 | [11#](https://github.com/aminoiu/e-voting/issues/25) | Voter should have the possibility to visualize his options in passed voting session. |
-| [#11]| Candidate should have the possibility to create a profile, used for voting session|
+| 12# | Candidate should have the possibility to create a profile, used for voting session|
