@@ -1,6 +1,6 @@
 | Issue link  | Requirement |
 | ------------- | ------------- |
-| [1#](https://github.com/aminoiu/e-voting/issues/1)  |2 types of users have the possibility to use the system, administrators and voters, each of them having their own acceptable actions;  |
+| [1#](https://github.com/aminoiu/e-voting/issues/1)  |3 types of users have the possibility to use the system, administrators, voters and candidates, each of them having their own acceptable actions;  |
 | [2#](https://github.com/aminoiu/e-voting/issues/2)  | Administrator authenticates into system using 2 levels of authentication, fingerprint and based on mobile application.  |
 | [3#](https://github.com/aminoiu/e-voting/issues/4)  | Administrator should be able to start a voting session, by completing with necessary information (the list of voters, options for vote, deadline for voting session, and other optional parameters);  |
 | [4#](https://github.com/aminoiu/e-voting/issues/7)  | Web system automatically send an e-mail to each voter, with the link to the voting page;  |
@@ -11,3 +11,4 @@
 | [9#](https://github.com/aminoiu/e-voting/issues/16)  | None of the users are allowed to edit the vote.  |
 | [10#](https://github.com/aminoiu/e-voting/issues/3)  | Voter authenticates into the system using e-mail and password. |
 | [11#](https://github.com/aminoiu/e-voting/issues/25) | Voter should have the possibility to visualize his options in passed voting session. |
+| [#11]| Candidate should have the possibility to create a profile, used for voting session|
