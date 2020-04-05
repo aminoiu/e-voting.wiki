@@ -10,3 +10,4 @@
 | [8#](https://github.com/aminoiu/e-voting/issues/22)  | The system should handle 1000 concomitant users.  |
 | [9#](https://github.com/aminoiu/e-voting/issues/11)  | The system validates voting process and secures it by using blockchain technology and its particularities.  |
 | [10#](https://github.com/aminoiu/e-voting/issues/24)  | The system should handle more than one voting session parallel. So, more administrators could start sessions without any problems, blockers.   |
+| 11# | Candidate profile will be deleted after the voting sessions is done. His/her profile information will be stocked into the history of the voting session |
