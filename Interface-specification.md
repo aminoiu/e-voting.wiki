@@ -1,4 +1,5 @@
 | **Endpoint identifier**  | **Method**  | **Method**  | **Message Details**  |
+| ------------- | ------------- | ------------- | ------------- |
 | @PostMapping(value = "/api/auth/signin")  | POST  | authenticateUser  | n/a  |
 | @PostMapping(value = "/api/auth/signup")  | POST  | registerUser  | n/a  |
 | @PostMapping(value = "/evoting/admins")  | POST  | createAdmin  | n/a  |
