@@ -12,3 +12,5 @@ Below are presented some activity diagrams which describes these parts, from adm
 ## Layered application architecture
 
 <img src="images/layerd_architecture.png">
+
+## Functional View for Frontend
