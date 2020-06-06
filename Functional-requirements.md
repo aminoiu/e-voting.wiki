@@ -2,7 +2,7 @@
 | ------------- | ------------- | ------------- | ------------- |
 | [1#](https://github.com/aminoiu/e-voting/issues/1)  |3 types of users have the possibility to use the system, administrators, voters and candidates, each of them having their own acceptable actions;  |
 | [2#](https://github.com/aminoiu/e-voting/issues/2)  | Administrator authenticates into system using 2 levels of authentication, fingerprint and based on mobile application.  |
-| [3#](https://github.com/aminoiu/e-voting/issues/4)  | Administrator should be able to start a voting session, by completing with necessary information (the list of voters, options for vote, deadline for voting session, and other optional parameters);  | Check information validation for starting new voting session. |
+| [3#](https://github.com/aminoiu/e-voting/issues/4)  | Administrator should be able to start a voting session, by completing with necessary information (the list of voters, options for vote, deadline for voting session, and other optional parameters);  | Check information validation for starting new voting session. | [TC1](https://github.com/aminoiu/e-voting/wiki/Test-plan#test-case-1) |
 | [4#](https://github.com/aminoiu/e-voting/issues/7)  | Web system automatically send an e-mail to each voter, with the link to the voting page;  |
 | [5#](https://github.com/aminoiu/e-voting/issues/8)  | Voter votes for an option, by choosing it and confirming the vote.  | Check casting vote process. |
 | [6#](https://github.com/aminoiu/e-voting/issues/9)  | There should be a separate page, where users, independent of type, can visualize voting process live, the vote percentage (number of voters, percentage of votes for each voting option etc.) |
