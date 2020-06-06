@@ -1,4 +1,4 @@
-# Test Case 1
+## Test Case 1
 
 **Test name:** Start new voting session
 
@@ -17,7 +17,7 @@
 ***
 
 
-# Test Case 2
+## Test Case 2
 
 **Test name:** 
 
@@ -35,7 +35,7 @@
 | 7 |  |  |  |
 ***
 
-# Test Case 3
+## Test Case 3
 
 **Test name:** 
 
@@ -53,7 +53,7 @@
 | 7 |  |  |  |
 ***
 
-# Test Case 4
+## Test Case 4
 
 **Test name:** 
 
@@ -71,7 +71,7 @@
 | 7 |  |  |  |
 ***
 
-# Test Case 5
+## Test Case 5
 
 **Test name:** 
 
