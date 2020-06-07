@@ -90,7 +90,5 @@
 | 1 | Candidate user access 'Profile' from menu | - | A form is opened with candidate main information |
 | 2 | Candidate user makes all required changes | - | All fields are valid |
 | 3 | Candidate user press the 'Submit' button | - | A confirmation dialog pop-ups |
-| 4 | Candidate user chooses 'Yes' | - | The profile is saved. |
-| 6 |  |  |  |
-| 7 |  |  |  |
+| 4 | Candidate user chooses 'Yes' | - | The profile with new information is saved. |
 ***
